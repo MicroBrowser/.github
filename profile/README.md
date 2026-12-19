@@ -3,7 +3,6 @@
   <br />
   <h1>MicroBrowser</h1>
   <p><strong>We build Micro, a minimal desktop browser for Windows.</strong></p>
-  <p>Windows-first · Native webviews · Open source</p>
 </div>
 
 ## Micro
