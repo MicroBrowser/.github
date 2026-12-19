@@ -1,13 +1,4 @@
-<table>
-  <tr>
-    <td align="center" bgcolor="#0d0d12">
-      <img src="../assets/micro-logo.png" width="104" alt="MicroBrowser logo" />
-      <h1>MicroBrowser</h1>
-      <p><strong>A little browser for a lot of the web.</strong></p>
-      <p>Windows-first · Native webviews · Open source</p>
-    </td>
-  </tr>
-</table>
+<p align="center"><img src="../assets/profile-banner.png" alt="MicroBrowser — A little browser for a lot of the web" width="1200" /></p>
 
 <p align="center">
   <a href="https://microbrowser.vercel.app">Website</a>
