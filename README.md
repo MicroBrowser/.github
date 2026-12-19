@@ -4,6 +4,6 @@ MicroBrowser builds **Micro**, a minimal desktop browser focused on practical br
 
 ## Featured project
 
-- [Micro](https://github.com/MicroBrowser/Micro) — desktop browser built with Tauri, Rust, React, and TypeScript.
+- [Micro](https://github.com/MicroBrowser/Micro) - desktop browser built with Tauri, Rust, React, and TypeScript.
 
 This repository contains organization profile and shared GitHub community files.
