@@ -15,7 +15,7 @@
   · <a href="https://github.com/MicroBrowser/Micro/issues">Issues</a>
 </p>
 
-## About
+## MicroBrowser
 
 Micro is a compact Windows desktop browser built with Tauri, Rust, React, and TypeScript. It focuses on familiar tabs, address and search, navigation history, selectable search engines, and a customizable new-tab screen.
 
